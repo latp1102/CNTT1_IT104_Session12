@@ -1,0 +1,63 @@
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  background-color: #CBD5E1;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.navigation {
+  background-color: #9CA3AF;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+}
+
+.menu {
+  width: 200px;
+  background-color: #16A34A;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 10px;
+  background-color: #FEF2F2;
+}
+
+.cart {
+  width: 200px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #FFFAFA;
+  padding: 20px;
+}
+
+.article {
+  width: 250px;
+  background-color: #93C5FD;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
